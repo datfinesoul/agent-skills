@@ -31,7 +31,7 @@ The agent should automatically map user intent to skills:
 
 ### Lifecycle Mapping (Implicit Commands)
 
-OpenCode supports slash commands (e.g., `/init`, `/undo`, `/redo`). This repository uses the **skills approach** for OpenCode—rather than defining custom commands like `/spec` or `/plan`, the agent invokes skills like `spec-driven-development` or `planning-and-task-breakdown` via the `skill` tool.
+OpenCode supports custom slash commands (e.g., `/init`, `/undo`, `/redo`), and you can create new ones. **This repository intentionally does not define custom commands.** Instead, the agent invokes skills via the `skill` tool — e.g., `spec-driven-development` instead of `/spec`, `planning-and-task-breakdown` instead of `/plan`.
 
 Agents in OpenCode must internally follow this lifecycle:
 
